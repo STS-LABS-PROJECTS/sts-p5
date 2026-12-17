@@ -1,0 +1,57 @@
+{
+ "fx.json": {
+  "samples": 288000,
+  "rms": 0.1654269834,
+  "peak": 0.8405265322
+ },
+ "hold.json": {
+  "samples": 192000,
+  "rms": 0.05892458581,
+  "peak": 0.2446762479
+ },
+ "legato-glide.json": {
+  "samples": 192000,
+  "rms": 0.1121426467,
+  "peak": 0.2426395768
+ },
+ "mono.json": {
+  "samples": 192000,
+  "rms": 0.03555384531,
+  "peak": 0.1299873503
+ },
+ "poly-chord.json": {
+  "samples": 192000,
+  "rms": 0.1132434674,
+  "peak": 0.65881657
+ },
+ "polymod-sync.json": {
+  "samples": 192000,
+  "rms": 0.2019975693,
+  "peak": 0.9149876679
+ },
+ "selfosc-age.json": {
+  "samples": 192000,
+  "rms": 0.05160397868,
+  "peak": 0.2341505363
+ },
+ "sr44.json": {
+  "samples": 176400,
+  "rms": 0.06752364918,
+  "peak": 0.485472352
+ },
+ "sr96.json": {
+  "samples": 384000,
+  "rms": 0.04956344027,
+  "peak": 0.1393133454
+ },
+ "unison.json": {
+  "samples": 192000,
+  "rms": 0.08029654884,
+  "peak": 0.5435863759
+ },
+ "wheel-lfo.json": {
+  "samples": 192000,
+  "rms": 0.1326882468,
+  "peak": 0.283823782
+ }
+}
